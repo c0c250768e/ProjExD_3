@@ -142,7 +142,7 @@ class Bomb:
 
 class Score:
     """
-    打ち落とした爆弾の数を表示するスコアに関するクラス
+    打ち落とした爆弾の数を表示するスコアに関するクラス.
     """
     def __init__(self):
         self.fonto = pg.font.SysFont(None, 30)
